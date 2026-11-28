@@ -1,0 +1,12 @@
+{
+  "name": "my-workflow-pack",
+  "displayName": "My Workflow Pack",
+  "version": "1.0.0",
+  "description": "Toggleable local bundle of related personal skills. Keep disabled when idle for 0 context token overhead.",
+  "suggestedPrompts": [
+    "Run the example workflow checklist on this repository",
+    "Audit this module using the bundled guidelines",
+    "Summarize verification steps before release"
+  ],
+  "disabled": true
+}

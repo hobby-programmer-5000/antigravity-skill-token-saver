@@ -1,0 +1,11 @@
+{
+  "entries": [
+    {
+      "path": "/absolute/path/to/your/skill-vault",
+      "include_only": [
+        "example-workflow",
+        "example-db-migration"
+      ]
+    }
+  ]
+}
